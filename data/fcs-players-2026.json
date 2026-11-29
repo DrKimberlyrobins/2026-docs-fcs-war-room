@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-11-28T19:56:29.060268+00:00",
+  "updated": "2026-11-29T20:26:57.726331+00:00",
   "games": [
     {
       "gameId": 401866532,
@@ -5929,6 +5929,69 @@
       "date": "2026-11-26T20:00:00.000Z",
       "homeTeam": "Alabama State",
       "awayTeam": "Tuskegee",
+      "stats": []
+    },
+    {
+      "gameId": 401934097,
+      "date": "2026-11-28T17:00:00.000Z",
+      "homeTeam": "Lehigh",
+      "awayTeam": "UAlbany",
+      "stats": []
+    },
+    {
+      "gameId": 401934095,
+      "date": "2026-11-28T17:00:00.000Z",
+      "homeTeam": "Monmouth",
+      "awayTeam": "Harvard",
+      "stats": []
+    },
+    {
+      "gameId": 401934096,
+      "date": "2026-11-28T18:00:00.000Z",
+      "homeTeam": "North Dakota",
+      "awayTeam": "Idaho State",
+      "stats": []
+    },
+    {
+      "gameId": 401868957,
+      "date": "2026-11-28T19:00:00.000Z",
+      "homeTeam": "Southern",
+      "awayTeam": "Grambling",
+      "stats": []
+    },
+    {
+      "gameId": 401934100,
+      "date": "2026-11-28T19:00:00.000Z",
+      "homeTeam": "Tennessee Tech",
+      "awayTeam": "Dayton",
+      "stats": []
+    },
+    {
+      "gameId": 401934099,
+      "date": "2026-11-28T20:00:00.000Z",
+      "homeTeam": "Weber State",
+      "awayTeam": "Western Illinois",
+      "stats": []
+    },
+    {
+      "gameId": 401934098,
+      "date": "2026-11-28T21:00:00.000Z",
+      "homeTeam": "Austin Peay",
+      "awayTeam": "Illinois State",
+      "stats": []
+    },
+    {
+      "gameId": 401934101,
+      "date": "2026-11-28T21:00:00.000Z",
+      "homeTeam": "Northern Arizona",
+      "awayTeam": "Long Island University",
+      "stats": []
+    },
+    {
+      "gameId": 401934102,
+      "date": "2026-11-29T01:00:00.000Z",
+      "homeTeam": "Montana",
+      "awayTeam": "Incarnate Word",
       "stats": []
     }
   ]
