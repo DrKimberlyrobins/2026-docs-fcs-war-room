@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-04T20:44:08.696697+00:00",
+  "updated": "2026-12-05T20:23:45.236970+00:00",
   "games": [
     {
       "gameId": 401866532,
@@ -5992,6 +5992,20 @@
       "date": "2026-11-29T01:00:00.000Z",
       "homeTeam": "Montana",
       "awayTeam": "Incarnate Word",
+      "stats": []
+    },
+    {
+      "gameId": 401934110,
+      "date": "2026-12-05T17:00:00.000Z",
+      "homeTeam": "Youngstown State",
+      "awayTeam": "Tennessee Tech",
+      "stats": []
+    },
+    {
+      "gameId": 401934104,
+      "date": "2026-12-05T17:00:00.000Z",
+      "homeTeam": "Mercer",
+      "awayTeam": "North Dakota",
       "stats": []
     }
   ]
