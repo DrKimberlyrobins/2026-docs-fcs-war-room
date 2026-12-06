@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-05T20:23:45.236970+00:00",
+  "updated": "2026-12-06T20:24:55.362077+00:00",
   "games": [
     {
       "gameId": 401866532,
@@ -6006,6 +6006,55 @@
       "date": "2026-12-05T17:00:00.000Z",
       "homeTeam": "Mercer",
       "awayTeam": "North Dakota",
+      "stats": []
+    },
+    {
+      "gameId": 401934109,
+      "date": "2026-12-05T19:00:00.000Z",
+      "homeTeam": "Stephen F. Austin",
+      "awayTeam": "Lehigh",
+      "stats": []
+    },
+    {
+      "gameId": 401934108,
+      "date": "2026-12-05T19:00:00.000Z",
+      "homeTeam": "Lamar",
+      "awayTeam": "Austin Peay",
+      "stats": []
+    },
+    {
+      "gameId": 401872642,
+      "date": "2026-12-05T19:00:00.000Z",
+      "homeTeam": "Prairie View A&M",
+      "awayTeam": "Alabama A&M",
+      "stats": []
+    },
+    {
+      "gameId": 401934105,
+      "date": "2026-12-05T20:00:00.000Z",
+      "homeTeam": "Montana State",
+      "awayTeam": "Harvard",
+      "stats": []
+    },
+    {
+      "gameId": 401934107,
+      "date": "2026-12-05T20:00:00.000Z",
+      "homeTeam": "South Dakota State",
+      "awayTeam": "Weber State",
+      "stats": []
+    },
+    {
+      "gameId": 401934106,
+      "date": "2026-12-05T21:00:00.000Z",
+      "homeTeam": "Tarleton State",
+      "awayTeam": "Montana",
+      "stats": []
+    },
+    {
+      "gameId": 401934103,
+      "date": "2026-12-06T03:00:00.000Z",
+      "homeTeam": "South Dakota",
+      "awayTeam": "Northern Arizona",
       "stats": []
     }
   ]
