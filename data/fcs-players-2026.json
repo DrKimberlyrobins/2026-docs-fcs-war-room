@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-12T05:48:29.915247+00:00",
+  "updated": "2026-12-13T04:20:14.559509+00:00",
   "games": [
     {
       "gameId": 401866532,
@@ -6062,6 +6062,34 @@
       "date": "2026-12-12T02:00:00.000Z",
       "homeTeam": "Montana State",
       "awayTeam": "Mercer",
+      "stats": []
+    },
+    {
+      "gameId": 401934112,
+      "date": "2026-12-12T17:00:00.000Z",
+      "homeTeam": "South Dakota State",
+      "awayTeam": "Youngstown State",
+      "stats": []
+    },
+    {
+      "gameId": 401874421,
+      "date": "2026-12-12T17:00:00.000Z",
+      "homeTeam": "South Carolina State",
+      "awayTeam": "Prairie View A&M",
+      "stats": []
+    },
+    {
+      "gameId": 401934114,
+      "date": "2026-12-12T20:00:00.000Z",
+      "homeTeam": "Stephen F. Austin",
+      "awayTeam": "Austin Peay",
+      "stats": []
+    },
+    {
+      "gameId": 401934113,
+      "date": "2026-12-13T00:45:00.000Z",
+      "homeTeam": "Tarleton State",
+      "awayTeam": "South Dakota",
       "stats": []
     }
   ]

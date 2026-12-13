@@ -1891,16 +1891,16 @@
     "classification": "fcs",
     "conference": "UAC",
     "overall": {
-      "games": 14,
+      "games": 15,
       "wins": 10,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "ppg": 34.86,
-      "allowed": 23.14,
-      "q1Scored": 8.93,
-      "q1Allowed": 6.14,
-      "h1Scored": 19.57,
-      "h1Allowed": 12.57
+      "ppg": 34.2,
+      "allowed": 24.87,
+      "q1Scored": 8.53,
+      "q1Allowed": 6.87,
+      "h1Scored": 19.4,
+      "h1Allowed": 13.87
     },
     "home": {
       "games": 8,
@@ -1915,16 +1915,16 @@
       "h1Allowed": 13.12
     },
     "away": {
-      "games": 6,
+      "games": 7,
       "wins": 4,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "ppg": 26.33,
-      "allowed": 22.67,
-      "q1Scored": 7.17,
-      "q1Allowed": 5.83,
-      "h1Scored": 13.5,
-      "h1Allowed": 11.83
+      "ppg": 26.14,
+      "allowed": 26.43,
+      "q1Scored": 6.57,
+      "q1Allowed": 7.43,
+      "h1Scored": 14.0,
+      "h1Allowed": 14.71
     },
     "games": [
       {
@@ -2122,6 +2122,20 @@
         "q1Allowed": 13,
         "h1Scored": 16,
         "h1Allowed": 16
+      },
+      {
+        "gameId": 401934114,
+        "date": "2026-12-12T20:00:00.000Z",
+        "opponent": "Stephen F. Austin",
+        "location": "away",
+        "pointsScored": 25,
+        "pointsAllowed": 49,
+        "won": false,
+        "tied": false,
+        "q1Scored": 3,
+        "q1Allowed": 17,
+        "h1Scored": 17,
+        "h1Allowed": 32
       }
     ]
   },
@@ -24315,16 +24329,16 @@
     "classification": "fcs",
     "conference": "SWAC",
     "overall": {
-      "games": 13,
-      "wins": 8,
+      "games": 14,
+      "wins": 9,
       "losses": 5,
       "ties": 0,
-      "ppg": 28.92,
-      "allowed": 27.08,
-      "q1Scored": 6.08,
-      "q1Allowed": 6.31,
-      "h1Scored": 13.77,
-      "h1Allowed": 14.54
+      "ppg": 30.5,
+      "allowed": 27.57,
+      "q1Scored": 6.64,
+      "q1Allowed": 6.57,
+      "h1Scored": 15.0,
+      "h1Allowed": 14.93
     },
     "home": {
       "games": 6,
@@ -24339,16 +24353,16 @@
       "h1Allowed": 15.0
     },
     "away": {
-      "games": 7,
-      "wins": 4,
+      "games": 8,
+      "wins": 5,
       "losses": 3,
       "ties": 0,
-      "ppg": 24.14,
-      "allowed": 24.86,
-      "q1Scored": 3.86,
-      "q1Allowed": 6.29,
-      "h1Scored": 13.71,
-      "h1Allowed": 14.14
+      "ppg": 27.5,
+      "allowed": 26.0,
+      "q1Scored": 5.12,
+      "q1Allowed": 6.75,
+      "h1Scored": 15.88,
+      "h1Allowed": 14.88
     },
     "games": [
       {
@@ -24532,6 +24546,20 @@
         "q1Allowed": 7,
         "h1Scored": 14,
         "h1Allowed": 21
+      },
+      {
+        "gameId": 401874421,
+        "date": "2026-12-12T17:00:00.000Z",
+        "opponent": "South Carolina State",
+        "location": "away",
+        "pointsScored": 51,
+        "pointsAllowed": 34,
+        "won": true,
+        "tied": false,
+        "q1Scored": 14,
+        "q1Allowed": 10,
+        "h1Scored": 31,
+        "h1Allowed": 20
       }
     ]
   },
@@ -27075,28 +27103,28 @@
     "classification": "fcs",
     "conference": "MEAC",
     "overall": {
-      "games": 12,
+      "games": 13,
       "wins": 10,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "ppg": 39.75,
-      "allowed": 18.25,
-      "q1Scored": 11.67,
-      "q1Allowed": 4.5,
-      "h1Scored": 22.08,
-      "h1Allowed": 9.83
+      "ppg": 39.31,
+      "allowed": 20.77,
+      "q1Scored": 11.54,
+      "q1Allowed": 5.23,
+      "h1Scored": 21.92,
+      "h1Allowed": 11.46
     },
     "home": {
-      "games": 6,
+      "games": 7,
       "wins": 5,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
-      "ppg": 45.0,
-      "allowed": 13.5,
-      "q1Scored": 12.5,
-      "q1Allowed": 3.83,
-      "h1Scored": 24.17,
-      "h1Allowed": 8.33
+      "ppg": 43.43,
+      "allowed": 18.86,
+      "q1Scored": 12.14,
+      "q1Allowed": 5.29,
+      "h1Scored": 23.57,
+      "h1Allowed": 11.57
     },
     "away": {
       "games": 6,
@@ -27278,6 +27306,20 @@
         "q1Allowed": 2,
         "h1Scored": 9,
         "h1Allowed": 9
+      },
+      {
+        "gameId": 401874421,
+        "date": "2026-12-12T17:00:00.000Z",
+        "opponent": "Prairie View A&M",
+        "location": "home",
+        "pointsScored": 34,
+        "pointsAllowed": 51,
+        "won": false,
+        "tied": false,
+        "q1Scored": 10,
+        "q1Allowed": 14,
+        "h1Scored": 20,
+        "h1Allowed": 31
       }
     ]
   },
@@ -27287,16 +27329,16 @@
     "classification": "fcs",
     "conference": "MVFC",
     "overall": {
-      "games": 13,
-      "wins": 10,
+      "games": 14,
+      "wins": 11,
       "losses": 3,
       "ties": 0,
-      "ppg": 34.31,
-      "allowed": 23.85,
-      "q1Scored": 7.77,
-      "q1Allowed": 4.85,
-      "h1Scored": 18.62,
-      "h1Allowed": 11.77
+      "ppg": 34.57,
+      "allowed": 24.36,
+      "q1Scored": 7.71,
+      "q1Allowed": 5.0,
+      "h1Scored": 18.0,
+      "h1Allowed": 11.64
     },
     "home": {
       "games": 7,
@@ -27311,16 +27353,16 @@
       "h1Allowed": 8.71
     },
     "away": {
-      "games": 6,
-      "wins": 3,
+      "games": 7,
+      "wins": 4,
       "losses": 3,
       "ties": 0,
-      "ppg": 28.17,
-      "allowed": 27.0,
-      "q1Scored": 3.5,
-      "q1Allowed": 5.83,
-      "h1Scored": 10.5,
-      "h1Allowed": 15.33
+      "ppg": 29.57,
+      "allowed": 27.57,
+      "q1Scored": 4.0,
+      "q1Allowed": 6.0,
+      "h1Scored": 10.43,
+      "h1Allowed": 14.57
     },
     "games": [
       {
@@ -27504,6 +27546,20 @@
         "q1Allowed": 14,
         "h1Scored": 28,
         "h1Allowed": 21
+      },
+      {
+        "gameId": 401934113,
+        "date": "2026-12-13T00:45:00.000Z",
+        "opponent": "Tarleton State",
+        "location": "away",
+        "pointsScored": 38,
+        "pointsAllowed": 31,
+        "won": true,
+        "tied": false,
+        "q1Scored": 7,
+        "q1Allowed": 7,
+        "h1Scored": 10,
+        "h1Allowed": 10
       }
     ]
   },
@@ -27571,28 +27627,28 @@
     "classification": "fcs",
     "conference": "MVFC",
     "overall": {
-      "games": 13,
-      "wins": 11,
+      "games": 14,
+      "wins": 12,
       "losses": 2,
       "ties": 0,
-      "ppg": 41.15,
-      "allowed": 16.77,
-      "q1Scored": 9.08,
-      "q1Allowed": 1.62,
-      "h1Scored": 20.92,
-      "h1Allowed": 7.54
+      "ppg": 40.57,
+      "allowed": 17.21,
+      "q1Scored": 8.93,
+      "q1Allowed": 1.5,
+      "h1Scored": 21.36,
+      "h1Allowed": 8.21
     },
     "home": {
-      "games": 8,
-      "wins": 8,
+      "games": 9,
+      "wins": 9,
       "losses": 0,
       "ties": 0,
-      "ppg": 47.88,
-      "allowed": 14.75,
-      "q1Scored": 10.88,
-      "q1Allowed": 0.88,
-      "h1Scored": 26.5,
-      "h1Allowed": 5.75
+      "ppg": 46.22,
+      "allowed": 15.67,
+      "q1Scored": 10.44,
+      "q1Allowed": 0.78,
+      "h1Scored": 26.56,
+      "h1Allowed": 7.0
     },
     "away": {
       "games": 5,
@@ -27788,6 +27844,20 @@
         "q1Allowed": 7,
         "h1Scored": 27,
         "h1Allowed": 13
+      },
+      {
+        "gameId": 401934112,
+        "date": "2026-12-12T17:00:00.000Z",
+        "opponent": "Youngstown State",
+        "location": "home",
+        "pointsScored": 33,
+        "pointsAllowed": 23,
+        "won": true,
+        "tied": false,
+        "q1Scored": 7,
+        "q1Allowed": 0,
+        "h1Scored": 27,
+        "h1Allowed": 17
       }
     ]
   },
@@ -29147,28 +29217,28 @@
     "classification": "fcs",
     "conference": "Southland",
     "overall": {
-      "games": 13,
-      "wins": 12,
+      "games": 14,
+      "wins": 13,
       "losses": 1,
       "ties": 0,
-      "ppg": 43.23,
-      "allowed": 13.31,
-      "q1Scored": 11.46,
-      "q1Allowed": 3.15,
-      "h1Scored": 26.31,
-      "h1Allowed": 5.77
+      "ppg": 43.64,
+      "allowed": 14.14,
+      "q1Scored": 11.86,
+      "q1Allowed": 3.14,
+      "h1Scored": 26.71,
+      "h1Allowed": 6.57
     },
     "home": {
-      "games": 7,
-      "wins": 7,
+      "games": 8,
+      "wins": 8,
       "losses": 0,
       "ties": 0,
-      "ppg": 47.86,
-      "allowed": 12.0,
-      "q1Scored": 13.43,
-      "q1Allowed": 2.43,
-      "h1Scored": 29.71,
-      "h1Allowed": 6.29
+      "ppg": 48.0,
+      "allowed": 13.62,
+      "q1Scored": 13.88,
+      "q1Allowed": 2.5,
+      "h1Scored": 30.0,
+      "h1Allowed": 7.62
     },
     "away": {
       "games": 6,
@@ -29364,6 +29434,20 @@
         "q1Allowed": 0,
         "h1Scored": 38,
         "h1Allowed": 0
+      },
+      {
+        "gameId": 401934114,
+        "date": "2026-12-12T20:00:00.000Z",
+        "opponent": "Austin Peay",
+        "location": "home",
+        "pointsScored": 49,
+        "pointsAllowed": 25,
+        "won": true,
+        "tied": false,
+        "q1Scored": 17,
+        "q1Allowed": 3,
+        "h1Scored": 32,
+        "h1Allowed": 17
       }
     ]
   },
@@ -30125,28 +30209,28 @@
     "classification": "fcs",
     "conference": "UAC",
     "overall": {
-      "games": 13,
+      "games": 14,
       "wins": 13,
-      "losses": 0,
+      "losses": 1,
       "ties": 0,
-      "ppg": 39.54,
-      "allowed": 22.08,
-      "q1Scored": 9.08,
-      "q1Allowed": 4.92,
-      "h1Scored": 22.15,
-      "h1Allowed": 11.0
+      "ppg": 38.93,
+      "allowed": 23.21,
+      "q1Scored": 8.93,
+      "q1Allowed": 5.07,
+      "h1Scored": 21.29,
+      "h1Allowed": 10.93
     },
     "home": {
-      "games": 7,
+      "games": 8,
       "wins": 7,
-      "losses": 0,
+      "losses": 1,
       "ties": 0,
-      "ppg": 45.14,
-      "allowed": 24.43,
-      "q1Scored": 9.43,
-      "q1Allowed": 5.43,
-      "h1Scored": 23.43,
-      "h1Allowed": 13.71
+      "ppg": 43.38,
+      "allowed": 26.12,
+      "q1Scored": 9.12,
+      "q1Allowed": 5.62,
+      "h1Scored": 21.75,
+      "h1Allowed": 13.25
     },
     "away": {
       "games": 6,
@@ -30342,6 +30426,20 @@
         "q1Allowed": 14,
         "h1Scored": 28,
         "h1Allowed": 14
+      },
+      {
+        "gameId": 401934113,
+        "date": "2026-12-13T00:45:00.000Z",
+        "opponent": "South Dakota",
+        "location": "home",
+        "pointsScored": 31,
+        "pointsAllowed": 38,
+        "won": false,
+        "tied": false,
+        "q1Scored": 7,
+        "q1Allowed": 7,
+        "h1Scored": 10,
+        "h1Allowed": 10
       }
     ]
   },
@@ -37521,16 +37619,16 @@
     "classification": "fcs",
     "conference": "MVFC",
     "overall": {
-      "games": 12,
+      "games": 13,
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "ppg": 39.75,
-      "allowed": 26.42,
-      "q1Scored": 8.33,
-      "q1Allowed": 6.17,
-      "h1Scored": 21.58,
-      "h1Allowed": 14.08
+      "ppg": 38.46,
+      "allowed": 26.92,
+      "q1Scored": 7.69,
+      "q1Allowed": 6.23,
+      "h1Scored": 21.23,
+      "h1Allowed": 15.08
     },
     "home": {
       "games": 7,
@@ -37545,16 +37643,16 @@
       "h1Allowed": 12.86
     },
     "away": {
-      "games": 5,
+      "games": 6,
       "wins": 3,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "ppg": 36.0,
-      "allowed": 29.4,
-      "q1Scored": 5.8,
-      "q1Allowed": 8.2,
-      "h1Scored": 19.0,
-      "h1Allowed": 15.8
+      "ppg": 33.83,
+      "allowed": 30.0,
+      "q1Scored": 4.83,
+      "q1Allowed": 8.0,
+      "h1Scored": 18.67,
+      "h1Allowed": 17.67
     },
     "games": [
       {
@@ -37724,6 +37822,20 @@
         "q1Allowed": 7,
         "h1Scored": 18,
         "h1Allowed": 21
+      },
+      {
+        "gameId": 401934112,
+        "date": "2026-12-12T17:00:00.000Z",
+        "opponent": "South Dakota State",
+        "location": "away",
+        "pointsScored": 23,
+        "pointsAllowed": 33,
+        "won": false,
+        "tied": false,
+        "q1Scored": 0,
+        "q1Allowed": 7,
+        "h1Scored": 17,
+        "h1Allowed": 27
       }
     ]
   }
