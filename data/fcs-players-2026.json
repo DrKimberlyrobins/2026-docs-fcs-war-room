@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-19T16:57:53.093041+00:00",
+  "updated": "2026-12-20T17:15:09.133498+00:00",
   "games": [
     {
       "gameId": 401866532,
@@ -6090,6 +6090,20 @@
       "date": "2026-12-13T00:45:00.000Z",
       "homeTeam": "Tarleton State",
       "awayTeam": "South Dakota",
+      "stats": []
+    },
+    {
+      "gameId": 401935634,
+      "date": "2026-12-19T21:00:00.000Z",
+      "homeTeam": "South Dakota State",
+      "awayTeam": "South Dakota",
+      "stats": []
+    },
+    {
+      "gameId": 401935635,
+      "date": "2026-12-20T01:00:00.000Z",
+      "homeTeam": "Montana State",
+      "awayTeam": "Stephen F. Austin",
       "stats": []
     }
   ]
